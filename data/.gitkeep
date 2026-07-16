@@ -1,0 +1,6 @@
+This directory holds the SQLite database file at runtime
+(canopy.db, plus its -wal / -shm companions while the server is running).
+
+The file itself is git-ignored — running `npm start` or `npm run db:migrate`
+creates it automatically. This placeholder just keeps the empty folder in
+version control.
